@@ -184,7 +184,7 @@ export function GameCanvas({ animalType }: Props) {
       ctx.globalAlpha = food.opacity;
 
       const pulse = food.eaten ? 1 : 1 + Math.sin(timestamp * 0.007) * 0.15;
-      const r = 8 * pulse;
+      const r = 5.6 * pulse;
 
       const grad = ctx.createRadialGradient(food.pos.x, food.pos.y, 0, food.pos.x, food.pos.y, r * 2);
       grad.addColorStop(0, color + 'ff');
